@@ -1,0 +1,4 @@
+[submodule "wlink"]
+	path = wlink
+	url = https://github.com/vklachkov-contrib/wlink.git
+	branch = fix-everything
